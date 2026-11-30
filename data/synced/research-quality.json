@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-23T12:27:22.472Z",
+  "generatedAt": "2026-11-30T13:30:22.486Z",
   "recordsChecked": 300,
   "criticalIssueCount": 0,
   "integrity": {
@@ -16,19 +16,19 @@
       "coveragePercent": 74.3
     },
     "venue": {
-      "missing": 27,
+      "missing": 26,
       "total": 300,
-      "coveragePercent": 91
+      "coveragePercent": 91.3
     },
     "publisher": {
-      "missing": 97,
+      "missing": 96,
       "total": 300,
-      "coveragePercent": 67.7
+      "coveragePercent": 68
     },
     "abstract": {
-      "missing": 114,
+      "missing": 113,
       "total": 300,
-      "coveragePercent": 62
+      "coveragePercent": 62.3
     },
     "keywords": {
       "missing": 77,
@@ -46,8 +46,8 @@
       "coveragePercent": 75
     },
     "authorOrcidIds": {
-      "missing": 902,
-      "total": 1156,
+      "missing": 903,
+      "total": 1157,
       "coveragePercent": 22
     }
   },

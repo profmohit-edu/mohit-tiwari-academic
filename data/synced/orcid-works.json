@@ -196,6 +196,20 @@
     "orcidPath": "/0000-0003-1836-3451/work/205469401"
   },
   {
+    "id": "doi:10.1007/s44564-026-00050-x",
+    "putCode": 234559221,
+    "title": "Converting AI adoption capacity into institutional governability in higher education",
+    "year": 2026,
+    "publicationDate": "2026-11-25",
+    "type": "Journal Article",
+    "sourceType": "journal-article",
+    "venue": "Discover Informatics",
+    "doi": "10.1007/s44564-026-00050-x",
+    "url": "https://doi.org/10.1007/s44564-026-00050-x",
+    "sourceName": "Crossref",
+    "orcidPath": "/0000-0003-1836-3451/work/234559221"
+  },
+  {
     "id": "doi:10.2139/ssrn.7255078",
     "putCode": 223614358,
     "title": "Cybersecurity Governance in Indian Higher Education Institutions: A Reproducible Computational Content Analysis and Organizational Maturity Architecture",

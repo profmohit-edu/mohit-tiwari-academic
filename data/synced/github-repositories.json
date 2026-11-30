@@ -1,5 +1,66 @@
 [
   {
+    "id": 1472100008,
+    "name": "mistrimitra",
+    "fullName": "profmohit-edu/mistrimitra",
+    "description": "Voice co-pilot for plant technicians on Gemini 3.8 Live: Hindi/Hinglish diagnosis from manuals, lockout-safe repair steps, work orders by voice.",
+    "url": "https://github.com/profmohit-edu/mistrimitra",
+    "homepage": "https://profmohit-edu.github.io/mistrimitra/",
+    "topics": [
+      "gemini-live",
+      "hinglish",
+      "maintenance",
+      "manufacturing",
+      "voice-agent"
+    ],
+    "languages": {
+      "JavaScript": 91015,
+      "HTML": 6707,
+      "CSS": 6180
+    },
+    "primaryLanguage": "JavaScript",
+    "stars": 0,
+    "forks": 0,
+    "license": "MIT",
+    "readmeSummary": "Bolo. Samjho. Kaam karo. A real-time voice co-pilot for plant maintenance technicians, built on Gemini 3.8 Live.",
+    "category": "Utilities",
+    "archived": false,
+    "fork": false,
+    "createdAt": "2026-11-25T17:09:05Z",
+    "updatedAt": "2026-11-25T18:10:19Z"
+  },
+  {
+    "id": 1469583734,
+    "name": "saanssaathi",
+    "fullName": "profmohit-edu/saanssaathi",
+    "description": "SaansSaathi: GenAI smog copilot that measures each family member's inhaled PM2.5 dose, finds clean-air windows and ranks swaps. PromptWars Virtual Challenge 6.",
+    "url": "https://github.com/profmohit-edu/saanssaathi",
+    "homepage": "https://profmohit-edu.github.io/saanssaathi/",
+    "topics": [
+      "air-quality",
+      "gemini",
+      "genai",
+      "india",
+      "pm25",
+      "promptwars"
+    ],
+    "languages": {
+      "JavaScript": 189104,
+      "CSS": 16948,
+      "HTML": 10487
+    },
+    "primaryLanguage": "JavaScript",
+    "stars": 0,
+    "forks": 0,
+    "license": "MIT",
+    "readmeSummary": "PromptWars Virtual, Challenge 6: Urban Air Quality Assistant",
+    "category": "Utilities",
+    "archived": false,
+    "fork": false,
+    "createdAt": "2026-11-24T03:05:26Z",
+    "updatedAt": "2026-11-24T04:06:58Z"
+  },
+  {
     "id": 1303651719,
     "name": "mohit-tiwari-academic",
     "fullName": "profmohit-edu/mohit-tiwari-academic",

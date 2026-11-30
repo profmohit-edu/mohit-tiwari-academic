@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-11-23T12:27:22.158Z",
-  "documentCount": 360,
+  "generatedAt": "2026-11-30T13:30:22.111Z",
+  "documentCount": 362,
   "collectionCounts": {
     "Publications": 300,
-    "Projects": 39,
+    "Projects": 41,
     "Datasets": 1,
     "Software": 7,
-    "GitHub": 38,
+    "GitHub": 40,
     "Patents": 0,
     "Teaching": 15,
     "Metrics": 14
@@ -486,6 +486,42 @@
         "citations": 0,
         "openAccess": "unknown",
         "authors": "Mohit Tiwari"
+      }
+    },
+    {
+      "id": "publication:doi:10.1007/s44564-026-00050-x",
+      "collections": [
+        "Publications"
+      ],
+      "title": "Converting AI adoption capacity into institutional governability in higher education",
+      "summary": "Higher-education institutions can possess data, infrastructure, expertise, managerial attention and implementation resources sufficient to adopt artificial intelligence while remaining unable to direct, constrain, monitor, review and account for AI use as an institution. This integrative theory-building review proposes an explanation of that conversion problem by synthesizing organizational AI-readiness research, organizational readiness for change, responsible-AI governance, higher-education AI policy, and digital-transformation literature. AI-adoption capacity is distinguished from institutional governability: the former concerns resources and capabilities for credible adoption, whereas th",
+      "content": "Converting AI adoption capacity into institutional governability in higher education Tripti Tiwari Mohit Tiwari Higher-education institutions can possess data, infrastructure, expertise, managerial attention and implementation resources sufficient to adopt artificial intelligence while remaining unable to direct, constrain, monitor, review and account for AI use as an institution. This integrative theory-building review proposes an explanation of that conversion problem by synthesizing organizational AI-readiness research, organizational readiness for change, responsible-AI governance, higher-education AI policy, and digital-transformation literature. AI-adoption capacity is distinguished from institutional governability: the former concerns resources and capabilities for credible adoption, whereas the latter concerns the capacity of an authorised institutional coalition to direct, constrain, monitor and revise a specified AI use. Organizational Readiness for Change is used as the principal explanatory lens. The synthesis proposes that conversion depends on governance change acquiring sufficient value, shared commitment and shared efficacy among actors whose cooperation is required; these collective states must be supported by workable authority, responsibility and resources. Evidence of governability becomes inspectable, for the AI uses that records capture, when authorized arrangements are enacted, generate traceable evidence, and are revised through monitoring and review. Higher education intensifies the problem because AI adoption can originate locally while obligations concerning privacy, assessment, research integrity, procurement, equity and accountability remain institution-wide. The resulting mechanism is not a maturity model, readiness scale or validated causal sequence. It instead identifies theoretically grounded failure points and a research agenda for studying why technically capable institutions may display fragmented AI governance. Tripti Tiwari, Mohit Tiwari (2026). Converting AI adoption capacity into institutional governability in higher education. Discover Informatics. https://doi.org/10.1007/s44564-026-00050-x Discover Informatics Springer Science and Business Media LLC 10.1007/s44564-026-00050-x 0 citations cited artificial intelligence adoption higher education AI governance organizational preparedness responsible AI governance AI poli",
+      "year": 2026,
+      "publicationType": "Journal Article",
+      "researchAreas": [
+        "Artificial Intelligence"
+      ],
+      "keywords": [
+        "artificial intelligence adoption",
+        "higher education",
+        "AI governance",
+        "organizational preparedness",
+        "responsible AI governance",
+        "AI policy",
+        "digital transformation",
+        "AI accountability",
+        "Artificial Intelligence in Education",
+        "Information Technology Governance and Strategy",
+        "Ethics and Social Impacts of AI"
+      ],
+      "url": "https://doi.org/10.1007/s44564-026-00050-x",
+      "metadata": {
+        "doi": "10.1007/s44564-026-00050-x",
+        "venue": "Discover Informatics",
+        "publisher": "Springer Science and Business Media LLC",
+        "citations": 0,
+        "openAccess": "open",
+        "authors": "Tripti Tiwari, Mohit Tiwari"
       }
     },
     {
@@ -10095,30 +10131,70 @@
       }
     },
     {
-      "id": "publication:doi:10.13140/rg.2.2.14434.91848",
+      "id": "repository:1472100008",
       "collections": [
-        "Publications"
+        "Projects",
+        "GitHub"
       ],
-      "title": "participated in the Ten Days National Level Faculty Refresher Program on \"Teacher and Teaching in HEI's\" organized from 11th to 22nd September, 2023,by IOT Academy MSME Registration No: UDYAM-TN-03-01015425,Coimbatore, Tamilnadu, India Regt, No. : FR/CBE/709/2021",
-      "summary": "Mohit Tiwari (2023). participated in the Ten Days National Level Faculty Refresher Program on \"Teacher and Teaching in HEI's\" organized from 11th to 22nd September, 2023,by IOT Academy MSME Registration No: UDYAM-TN-03-01015425,Coimbatore, Tamilnadu, India Regt, No. : FR/CBE/709/2021. https://doi.org/10.13140/rg.2.2.14434.91848",
-      "content": "participated in the Ten Days National Level Faculty Refresher Program on \"Teacher and Teaching in HEI's\" organized from 11th to 22nd September, 2023,by IOT Academy MSME Registration No: UDYAM-TN-03-01015425,Coimbatore, Tamilnadu, India Regt, No. : FR/CBE/709/2021 Mohit Tiwari Mohit Tiwari (2023). participated in the Ten Days National Level Faculty Refresher Program on \"Teacher and Teaching in HEI's\" organized from 11th to 22nd September, 2023,by IOT Academy MSME Registration No: UDYAM-TN-03-01015425,Coimbatore, Tamilnadu, India Regt, No. : FR/CBE/709/2021. https://doi.org/10.13140/rg.2.2.14434.91848 10.13140/rg.2.2.14434.91848 0 citations cited Internet of Things Government (linguistics) Internet of Things ORCID OpenAlex",
-      "year": 2023,
-      "publicationType": "Other",
-      "researchAreas": [
-        "Internet of Things"
-      ],
+      "title": "mistrimitra",
+      "summary": "Voice co-pilot for plant technicians on Gemini 3.8 Live: Hindi/Hinglish diagnosis from manuals, lockout-safe repair steps, work orders by voice.",
+      "content": "mistrimitra Voice co-pilot for plant technicians on Gemini 3.8 Live: Hindi/Hinglish diagnosis from manuals, lockout-safe repair steps, work orders by voice. Bolo. Samjho. Kaam karo. A real-time voice co-pilot for plant maintenance technicians, built on Gemini 3.8 Live. gemini-live hinglish maintenance manufacturing voice-agent JavaScript HTML CSS Utilities MIT",
+      "year": 2026,
+      "publicationType": null,
+      "researchAreas": [],
       "keywords": [
-        "Internet of Things",
-        "Government (linguistics)"
+        "gemini-live",
+        "hinglish",
+        "maintenance",
+        "manufacturing",
+        "voice-agent",
+        "JavaScript",
+        "HTML",
+        "CSS",
+        "Utilities"
       ],
-      "url": "https://doi.org/10.13140/rg.2.2.14434.91848",
+      "url": "https://github.com/profmohit-edu/mistrimitra",
       "metadata": {
-        "doi": "10.13140/rg.2.2.14434.91848",
-        "venue": null,
-        "publisher": null,
-        "citations": 0,
-        "openAccess": "open",
-        "authors": "Mohit Tiwari"
+        "category": "Utilities",
+        "language": "JavaScript",
+        "stars": 0,
+        "forks": 0,
+        "license": "MIT",
+        "updatedAt": "2026-11-25T18:10:19Z"
+      }
+    },
+    {
+      "id": "repository:1469583734",
+      "collections": [
+        "Projects",
+        "GitHub"
+      ],
+      "title": "saanssaathi",
+      "summary": "SaansSaathi: GenAI smog copilot that measures each family member's inhaled PM2.5 dose, finds clean-air windows and ranks swaps. PromptWars Virtual Challenge 6.",
+      "content": "saanssaathi SaansSaathi: GenAI smog copilot that measures each family member's inhaled PM2.5 dose, finds clean-air windows and ranks swaps. PromptWars Virtual Challenge 6. PromptWars Virtual, Challenge 6: Urban Air Quality Assistant air-quality gemini genai india pm25 promptwars JavaScript CSS HTML Utilities MIT",
+      "year": 2026,
+      "publicationType": null,
+      "researchAreas": [],
+      "keywords": [
+        "air-quality",
+        "gemini",
+        "genai",
+        "india",
+        "pm25",
+        "promptwars",
+        "JavaScript",
+        "CSS",
+        "HTML",
+        "Utilities"
+      ],
+      "url": "https://github.com/profmohit-edu/saanssaathi",
+      "metadata": {
+        "category": "Utilities",
+        "language": "JavaScript",
+        "stars": 0,
+        "forks": 0,
+        "license": "MIT",
+        "updatedAt": "2026-11-24T04:06:58Z"
       }
     },
     {
@@ -11510,8 +11586,8 @@
         "Metrics"
       ],
       "title": "Publications",
-      "summary": "Publications: 612. Source: ORCID.",
-      "content": "publications Publications 612 ORCID ",
+      "summary": "Publications: 613. Source: ORCID.",
+      "content": "publications Publications 613 ORCID ",
       "year": null,
       "publicationType": null,
       "researchAreas": [],
@@ -11522,7 +11598,7 @@
       ],
       "url": null,
       "metadata": {
-        "value": 612,
+        "value": 613,
         "source": "ORCID",
         "status": "verified"
       }
@@ -11671,8 +11747,8 @@
         "Metrics"
       ],
       "title": "Projects",
-      "summary": "Projects: 24. Source: GitHub.",
-      "content": "projects Projects 24 GitHub ",
+      "summary": "Projects: 26. Source: GitHub.",
+      "content": "projects Projects 26 GitHub ",
       "year": null,
       "publicationType": null,
       "researchAreas": [],
@@ -11683,7 +11759,7 @@
       ],
       "url": null,
       "metadata": {
-        "value": 24,
+        "value": 26,
         "source": "GitHub",
         "status": "verified"
       }

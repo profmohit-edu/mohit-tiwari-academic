@@ -19441,5 +19441,75 @@
     },
     "openAlex": null,
     "enrichedAt": "2026-11-23T12:27:15.870Z"
+  },
+  "10.1007/s44564-026-00050-x": {
+    "crossref": {
+      "title": "Converting AI adoption capacity into institutional governability in higher education",
+      "authors": [
+        "Tripti Tiwari",
+        "Mohit Tiwari"
+      ],
+      "authorIdentifiers": [
+        {
+          "name": "Tripti Tiwari",
+          "orcid": null
+        },
+        {
+          "name": "Mohit Tiwari",
+          "orcid": "0000-0003-1836-3451"
+        }
+      ],
+      "venue": "Discover Informatics",
+      "publisher": "Springer Science and Business Media LLC",
+      "volume": "1",
+      "issue": "1",
+      "pages": null,
+      "publicationDate": "2026-11-25",
+      "type": "Journal Article",
+      "abstract": null,
+      "keywords": [],
+      "pdf": "https://link.springer.com/content/pdf/10.1007/s44564-026-00050-x.pdf",
+      "publisherUrl": "https://doi.org/10.1007/s44564-026-00050-x"
+    },
+    "openAlex": {
+      "title": "Converting AI adoption capacity into institutional governability in higher education",
+      "authors": [
+        "Tripti Tiwari",
+        "Mohit Tiwari"
+      ],
+      "authorIdentifiers": [
+        {
+          "name": "Tripti Tiwari",
+          "orcid": "0000-0002-9016-1988"
+        },
+        {
+          "name": "Mohit Tiwari",
+          "orcid": "0000-0003-1836-3451"
+        }
+      ],
+      "venue": "Discover Informatics",
+      "publisher": "Springer Science+Business Media",
+      "publicationDate": "2026-11-25",
+      "abstract": "Higher-education institutions can possess data, infrastructure, expertise, managerial attention and implementation resources sufficient to adopt artificial intelligence while remaining unable to direct, constrain, monitor, review and account for AI use as an institution. This integrative theory-building review proposes an explanation of that conversion problem by synthesizing organizational AI-readiness research, organizational readiness for change, responsible-AI governance, higher-education AI policy, and digital-transformation literature. AI-adoption capacity is distinguished from institutional governability: the former concerns resources and capabilities for credible adoption, whereas the latter concerns the capacity of an authorised institutional coalition to direct, constrain, monitor and revise a specified AI use. Organizational Readiness for Change is used as the principal explanatory lens. The synthesis proposes that conversion depends on governance change acquiring sufficient value, shared commitment and shared efficacy among actors whose cooperation is required; these collective states must be supported by workable authority, responsibility and resources. Evidence of governability becomes inspectable, for the AI uses that records capture, when authorized arrangements are enacted, generate traceable evidence, and are revised through monitoring and review. Higher education intensifies the problem because AI adoption can originate locally while obligations concerning privacy, assessment, research integrity, procurement, equity and accountability remain institution-wide. The resulting mechanism is not a maturity model, readiness scale or validated causal sequence. It instead identifies theoretically grounded failure points and a research agenda for studying why technically capable institutions may display fragmented AI governance.",
+      "keywords": [
+        "artificial intelligence adoption",
+        "higher education",
+        "AI governance",
+        "organizational preparedness",
+        "responsible AI governance",
+        "AI policy",
+        "digital transformation",
+        "AI accountability",
+        "Artificial Intelligence in Education",
+        "Information Technology Governance and Strategy",
+        "Ethics and Social Impacts of AI"
+      ],
+      "citationCount": 0,
+      "isOpenAccess": true,
+      "openAccessUrl": "https://doi.org/10.1007/s44564-026-00050-x",
+      "pdf": "https://link.springer.com/content/pdf/10.1007/s44564-026-00050-x.pdf",
+      "publisherUrl": "https://doi.org/10.1007/s44564-026-00050-x"
+    },
+    "enrichedAt": "2026-11-30T13:30:13.211Z"
   }
 }

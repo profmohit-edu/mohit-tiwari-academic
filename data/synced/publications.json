@@ -945,6 +945,69 @@
     ]
   },
   {
+    "id": "doi:10.1007/s44564-026-00050-x",
+    "title": "Converting AI adoption capacity into institutional governability in higher education",
+    "year": 2026,
+    "publicationDate": "2026-11-25",
+    "type": "Journal Article",
+    "sourceType": "journal-article",
+    "authors": [
+      "Tripti Tiwari",
+      "Mohit Tiwari"
+    ],
+    "authorIdentifiers": [
+      {
+        "name": "Tripti Tiwari",
+        "orcid": null
+      },
+      {
+        "name": "Mohit Tiwari",
+        "orcid": "0000-0003-1836-3451"
+      }
+    ],
+    "venue": "Discover Informatics",
+    "publisher": "Springer Science and Business Media LLC",
+    "volume": "1",
+    "issue": "1",
+    "pages": null,
+    "doi": "10.1007/s44564-026-00050-x",
+    "abstract": "Higher-education institutions can possess data, infrastructure, expertise, managerial attention and implementation resources sufficient to adopt artificial intelligence while remaining unable to direct, constrain, monitor, review and account for AI use as an institution. This integrative theory-building review proposes an explanation of that conversion problem by synthesizing organizational AI-readiness research, organizational readiness for change, responsible-AI governance, higher-education AI policy, and digital-transformation literature. AI-adoption capacity is distinguished from institutional governability: the former concerns resources and capabilities for credible adoption, whereas the latter concerns the capacity of an authorised institutional coalition to direct, constrain, monitor and revise a specified AI use. Organizational Readiness for Change is used as the principal explanatory lens. The synthesis proposes that conversion depends on governance change acquiring sufficient value, shared commitment and shared efficacy among actors whose cooperation is required; these collective states must be supported by workable authority, responsibility and resources. Evidence of governability becomes inspectable, for the AI uses that records capture, when authorized arrangements are enacted, generate traceable evidence, and are revised through monitoring and review. Higher education intensifies the problem because AI adoption can originate locally while obligations concerning privacy, assessment, research integrity, procurement, equity and accountability remain institution-wide. The resulting mechanism is not a maturity model, readiness scale or validated causal sequence. It instead identifies theoretically grounded failure points and a research agenda for studying why technically capable institutions may display fragmented AI governance.",
+    "keywords": [
+      "artificial intelligence adoption",
+      "higher education",
+      "AI governance",
+      "organizational preparedness",
+      "responsible AI governance",
+      "AI policy",
+      "digital transformation",
+      "AI accountability",
+      "Artificial Intelligence in Education",
+      "Information Technology Governance and Strategy",
+      "Ethics and Social Impacts of AI"
+    ],
+    "researchAreas": [
+      "Artificial Intelligence"
+    ],
+    "citation": "Tripti Tiwari, Mohit Tiwari (2026). Converting AI adoption capacity into institutional governability in higher education. Discover Informatics. https://doi.org/10.1007/s44564-026-00050-x",
+    "bibtex": "@article{tiwari2026converting,\n  title = {Converting AI adoption capacity into institutional governability in higher education},\n  author = {Tripti Tiwari and Mohit Tiwari},\n  year = {2026},\n  journal = {Discover Informatics},\n  publisher = {Springer Science and Business Media LLC},\n  volume = {1},\n  number = {1},\n  doi = {10.1007/s44564-026-00050-x}\n}",
+    "citationCount": 0,
+    "openAccess": "open",
+    "links": {
+      "doi": "https://doi.org/10.1007/s44564-026-00050-x",
+      "pdf": "https://link.springer.com/content/pdf/10.1007/s44564-026-00050-x.pdf",
+      "slides": null,
+      "video": null,
+      "github": null,
+      "dataset": null,
+      "publisher": "https://doi.org/10.1007/s44564-026-00050-x"
+    },
+    "sources": [
+      "ORCID",
+      "Crossref",
+      "OpenAlex"
+    ]
+  },
+  {
     "id": "doi:10.2139/ssrn.7255078",
     "title": "Cybersecurity Governance in Indian Higher Education Institutions: A Reproducible Computational Content Analysis and Organizational Maturity Architecture",
     "year": 2026,
@@ -20577,54 +20640,6 @@
       "github": null,
       "dataset": null,
       "publisher": "https://doi.org/10.13140/rg.2.2.12185.19045"
-    },
-    "sources": [
-      "ORCID",
-      "OpenAlex"
-    ]
-  },
-  {
-    "id": "doi:10.13140/rg.2.2.14434.91848",
-    "title": "participated in the Ten Days National Level Faculty Refresher Program on \"Teacher and Teaching in HEI's\" organized from 11th to 22nd September, 2023,by IOT Academy MSME Registration No: UDYAM-TN-03-01015425,Coimbatore, Tamilnadu, India Regt, No. : FR/CBE/709/2021",
-    "year": 2023,
-    "publicationDate": "2023-01-01",
-    "type": "Other",
-    "sourceType": "data-set",
-    "authors": [
-      "Mohit Tiwari"
-    ],
-    "authorIdentifiers": [
-      {
-        "name": "Mohit Tiwari",
-        "orcid": "0000-0003-1836-3451"
-      }
-    ],
-    "venue": null,
-    "publisher": null,
-    "volume": null,
-    "issue": null,
-    "pages": null,
-    "doi": "10.13140/rg.2.2.14434.91848",
-    "abstract": null,
-    "keywords": [
-      "Internet of Things",
-      "Government (linguistics)"
-    ],
-    "researchAreas": [
-      "Internet of Things"
-    ],
-    "citation": "Mohit Tiwari (2023). participated in the Ten Days National Level Faculty Refresher Program on \"Teacher and Teaching in HEI's\" organized from 11th to 22nd September, 2023,by IOT Academy MSME Registration No: UDYAM-TN-03-01015425,Coimbatore, Tamilnadu, India Regt, No. : FR/CBE/709/2021. https://doi.org/10.13140/rg.2.2.14434.91848",
-    "bibtex": "@misc{tiwari2023participated,\n  title = {participated in the Ten Days National Level Faculty Refresher Program on \"Teacher and Teaching in HEI's\" organized from 11th to 22nd September, 2023,by IOT Academy MSME Registration No: UDYAM-TN-03-01015425,Coimbatore, Tamilnadu, India Regt, No. : FR/CBE/709/2021},\n  author = {Mohit Tiwari},\n  year = {2023},\n  doi = {10.13140/rg.2.2.14434.91848}\n}",
-    "citationCount": 0,
-    "openAccess": "open",
-    "links": {
-      "doi": "https://doi.org/10.13140/rg.2.2.14434.91848",
-      "pdf": null,
-      "slides": null,
-      "video": null,
-      "github": null,
-      "dataset": null,
-      "publisher": "https://doi.org/10.13140/rg.2.2.14434.91848"
     },
     "sources": [
       "ORCID",

@@ -1,5 +1,33 @@
 [
   {
+    "id": "doi:10.4018/979-8-2600-0191-2.ch009",
+    "putCode": 235516368,
+    "title": "A Lattice-Based Post-Quantum Authentication Framework Using CRYSTALS-Kyber for Secure Communications and Digital Trust",
+    "year": 2027,
+    "publicationDate": "2027-01-05",
+    "type": "Book Chapter",
+    "sourceType": "book-chapter",
+    "venue": null,
+    "doi": "10.4018/979-8-2600-0191-2.ch009",
+    "url": "https://doi.org/10.4018/979-8-2600-0191-2.ch009",
+    "sourceName": "Crossref",
+    "orcidPath": "/0000-0003-1836-3451/work/235516368"
+  },
+  {
+    "id": "doi:10.4018/979-8-2600-0191-2.ch013",
+    "putCode": 235516369,
+    "title": "A McEliece–Rainbow Quantum-Resistant Blockchain System for Data Protection and Digital Trust",
+    "year": 2027,
+    "publicationDate": "2027-01-05",
+    "type": "Book Chapter",
+    "sourceType": "book-chapter",
+    "venue": null,
+    "doi": "10.4018/979-8-2600-0191-2.ch013",
+    "url": "https://doi.org/10.4018/979-8-2600-0191-2.ch013",
+    "sourceName": "Crossref",
+    "orcidPath": "/0000-0003-1836-3451/work/235516369"
+  },
+  {
     "id": "doi:10.1007/978-981-95-0465-7_27",
     "putCode": 230505090,
     "title": "Fuzzy Mathematical Modeling-Based Sustainability Assessment in Distributed Generation Through Intelligent Systems",
@@ -266,6 +294,20 @@
     "orcidPath": "/0000-0003-1836-3451/work/227050563"
   },
   {
+    "id": "doi:10.4018/979-8-2600-5662-2.ch007",
+    "putCode": 235620945,
+    "title": "Explainable AI-Assisted Quantum-Safe Protocol Design for Intelligent Communication Systems",
+    "year": 2026,
+    "publicationDate": "2026-12-18",
+    "type": "Book Chapter",
+    "sourceType": "book-chapter",
+    "venue": null,
+    "doi": "10.4018/979-8-2600-5662-2.ch007",
+    "url": "https://doi.org/10.4018/979-8-2600-5662-2.ch007",
+    "sourceName": "Crossref",
+    "orcidPath": "/0000-0003-1836-3451/work/235620945"
+  },
+  {
     "id": "doi:10.21203/rs.3.rs-11739412/v1",
     "putCode": 233969172,
     "title": "FedGuard: An Explainable Centralized Fraud-Detection Baseline on PaySim and IEEE-CIS",
@@ -502,6 +544,20 @@
     "url": "https://doi.org/10.21203/rs.3.rs-11028181/v1",
     "sourceName": "Crossref",
     "orcidPath": "/0000-0003-1836-3451/work/226775702"
+  },
+  {
+    "id": "doi:10.21203/rs.3.rs-11947069/v1",
+    "putCode": 235535417,
+    "title": "When Evidence Sufficiency Is Not Enough: A Negative-Result Study of Sufficiency-Guided Retrieval-Augmented Generation for Biomedical Question Answering",
+    "year": 2026,
+    "publicationDate": "2026-12-04",
+    "type": "Preprint",
+    "sourceType": "preprint",
+    "venue": null,
+    "doi": "10.21203/rs.3.rs-11947069/v1",
+    "url": "https://doi.org/10.21203/rs.3.rs-11947069/v1",
+    "sourceName": "Crossref",
+    "orcidPath": "/0000-0003-1836-3451/work/235535417"
   },
   {
     "id": "orcid:210296541",

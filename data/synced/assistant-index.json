@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T13:30:22.111Z",
+  "generatedAt": "2026-12-07T13:14:11.851Z",
   "documentCount": 362,
   "collectionCounts": {
     "Publications": 300,
@@ -12,6 +12,91 @@
     "Metrics": 14
   },
   "documents": [
+    {
+      "id": "publication:doi:10.4018/979-8-2600-0191-2.ch009",
+      "collections": [
+        "Publications"
+      ],
+      "title": "A Lattice-Based Post-Quantum Authentication Framework Using CRYSTALS-Kyber for Secure Communications and Digital Trust",
+      "summary": "The development of quantum computing presents a huge challenge to cryptography. A Post-Quantum Cryptographic Authentication Framework for Secure Communication is designed with the purpose of providing confidentiality, authenticity and integrity of data protection mechanisms against attacks both in classical and quantum computing scenarios. This framework incorporates the use of cryptographic methods based on lattices such as post-quantum digital signature schemes and post-quantum key encapsulation mechanisms to ensure the establishment of strong identity authentication and generation of secret keys. A multilayer structure is established to guarantee efficient authentication, encryption of in",
+      "content": "A Lattice-Based Post-Quantum Authentication Framework Using CRYSTALS-Kyber for Secure Communications and Digital Trust Roshan Chitranshi Stefina Macwan Raynukaazhakarsamy T. Santhymol Mohit Tiwari N. V. Keerthana T. Nithya The development of quantum computing presents a huge challenge to cryptography. A Post-Quantum Cryptographic Authentication Framework for Secure Communication is designed with the purpose of providing confidentiality, authenticity and integrity of data protection mechanisms against attacks both in classical and quantum computing scenarios. This framework incorporates the use of cryptographic methods based on lattices such as post-quantum digital signature schemes and post-quantum key encapsulation mechanisms to ensure the establishment of strong identity authentication and generation of secret keys. A multilayer structure is established to guarantee efficient authentication, encryption of information and management of secret keys while ensuring the flexibility of the system for the cloud, Internet of Things (IoT) and distributed networks. A framework that enables the hybrid implementation of cryptography is also considered with the aim of achieving compatibility between the new post-quantum system and current security infrastructure. Roshan Chitranshi, Stefina Macwan, Raynukaazhakarsamy, T. Santhymol, Mohit Tiwari, N. V. Keerthana, T. Nithya (2027). A Lattice-Based Post-Quantum Authentication Framework Using CRYSTALS-Kyber for Secure Communications and Digital Trust. Quantum Computing Innovations for Secure Communications and Digital Trust. https://doi.org/10.4018/979-8-2600-0191-2.ch009 Quantum Computing Innovations for Secure Communications and Digital Trust IGI Global Scientific Publishing 10.4018/979-8-2600-0191-2.ch009 0 citations cited post-quantum cryptography lattice-based cryptography CRYSTALS-Kyber digital signatures key encapsulation mechanism authentication secure communication hybrid encryption Internet of Things security cloud security distributed networks key management quantum computing threats Cryptography and Data Security Quantum Information and Cryptography Advanced Authentication Protocols Security Cyber Security Cloud Computing Internet of Things ORCID Crossref OpenAlex",
+      "year": 2027,
+      "publicationType": "Book Chapter",
+      "researchAreas": [
+        "Cyber Security",
+        "Cloud Computing",
+        "Internet of Things"
+      ],
+      "keywords": [
+        "post-quantum cryptography",
+        "lattice-based cryptography",
+        "CRYSTALS-Kyber",
+        "digital signatures",
+        "key encapsulation mechanism",
+        "authentication",
+        "secure communication",
+        "hybrid encryption",
+        "Internet of Things security",
+        "cloud security",
+        "distributed networks",
+        "key management",
+        "quantum computing threats",
+        "Cryptography and Data Security",
+        "Quantum Information and Cryptography",
+        "Advanced Authentication Protocols Security"
+      ],
+      "url": "https://doi.org/10.4018/979-8-2600-0191-2.ch009",
+      "metadata": {
+        "doi": "10.4018/979-8-2600-0191-2.ch009",
+        "venue": "Quantum Computing Innovations for Secure Communications and Digital Trust",
+        "publisher": "IGI Global Scientific Publishing",
+        "citations": 0,
+        "openAccess": "unknown",
+        "authors": "Roshan Chitranshi, Stefina Macwan, Raynukaazhakarsamy, T. Santhymol, Mohit Tiwari, N. V. Keerthana, T. Nithya"
+      }
+    },
+    {
+      "id": "publication:doi:10.4018/979-8-2600-0191-2.ch013",
+      "collections": [
+        "Publications"
+      ],
+      "title": "A McEliece–Rainbow Quantum-Resistant Blockchain System for Data Protection and Digital Trust",
+      "summary": "In this chapter, we propose the MR-QBDS (McElieceRainbow Quantum Blockchain Distributed System), which integrates both code-based and multivariate cryptographic algorithms to enable safe and efficient decentralized computations using quantum computers. It leverages the McEliece algorithm for the safe key exchange and encryption process while using the Rainbow protocol for user authentication in an efficient manner and with quantum resistance. The MR-QBDS system is based on a hybrid consensus algorithm by using both PBFT (Practical Byzantine Fault Tolerance) and PoS (Proof-of-Stake) methods for handling any threats from the hostile nodes as well as issues within the network. Moreover, a syste",
+      "content": "A McEliece–Rainbow Quantum-Resistant Blockchain System for Data Protection and Digital Trust I. Nandhini P. Sathyabama Parthasarathi Murugesan Mohit Tiwari Vasantha Rudramalla S. Sangeetha In this chapter, we propose the MR-QBDS (McElieceRainbow Quantum Blockchain Distributed System), which integrates both code-based and multivariate cryptographic algorithms to enable safe and efficient decentralized computations using quantum computers. It leverages the McEliece algorithm for the safe key exchange and encryption process while using the Rainbow protocol for user authentication in an efficient manner and with quantum resistance. The MR-QBDS system is based on a hybrid consensus algorithm by using both PBFT (Practical Byzantine Fault Tolerance) and PoS (Proof-of-Stake) methods for handling any threats from the hostile nodes as well as issues within the network. Moreover, a system based on artificial intelligence will be implemented for detecting any anomalies. According to the performance criteria, including transaction throughput, delay time, cryptography overheads, and quantum security degree, the suggested framework shows a promising balance between security and performance. I. Nandhini, P. Sathyabama, Parthasarathi Murugesan, Mohit Tiwari, Vasantha Rudramalla, S. Sangeetha (2027). A McEliece–Rainbow Quantum-Resistant Blockchain System for Data Protection and Digital Trust. Quantum Computing Innovations for Secure Communications and Digital Trust. https://doi.org/10.4018/979-8-2600-0191-2.ch013 Quantum Computing Innovations for Secure Communications and Digital Trust IGI Global Scientific Publishing 10.4018/979-8-2600-0191-2.ch013 0 citations cited quantum-resistant blockchain McEliece cryptosystem multivariate public-key cryptography code-based cryptography hybrid consensus PBFT proof-of-stake key exchange user authentication anomaly detection artificial intelligence transaction throughput Blockchain Technology Applications and Security Cryptography and Data Security Blockchain Technology in Education and Learning Artificial Intelligence Cyber Security Blockchain ORCID Crossref OpenAlex",
+      "year": 2027,
+      "publicationType": "Book Chapter",
+      "researchAreas": [
+        "Artificial Intelligence",
+        "Cyber Security",
+        "Blockchain"
+      ],
+      "keywords": [
+        "quantum-resistant blockchain",
+        "McEliece cryptosystem",
+        "multivariate public-key cryptography",
+        "code-based cryptography",
+        "hybrid consensus",
+        "PBFT",
+        "proof-of-stake",
+        "key exchange",
+        "user authentication",
+        "anomaly detection",
+        "artificial intelligence",
+        "transaction throughput",
+        "Blockchain Technology Applications and Security",
+        "Cryptography and Data Security",
+        "Blockchain Technology in Education and Learning"
+      ],
+      "url": "https://doi.org/10.4018/979-8-2600-0191-2.ch013",
+      "metadata": {
+        "doi": "10.4018/979-8-2600-0191-2.ch013",
+        "venue": "Quantum Computing Innovations for Secure Communications and Digital Trust",
+        "publisher": "IGI Global Scientific Publishing",
+        "citations": 0,
+        "openAccess": "unknown",
+        "authors": "I. Nandhini, P. Sathyabama, Parthasarathi Murugesan, Mohit Tiwari, Vasantha Rudramalla, S. Sangeetha"
+      }
+    },
     {
       "id": "publication:doi:10.1007/978-981-95-0465-7_27",
       "collections": [
@@ -677,6 +762,45 @@
       }
     },
     {
+      "id": "publication:doi:10.4018/979-8-2600-5662-2.ch007",
+      "collections": [
+        "Publications"
+      ],
+      "title": "Explainable AI-Assisted Quantum-Safe Protocol Design for Intelligent Communication Systems",
+      "summary": "The development of quantum computers brings serious obstacles to current encryption methods that may endanger the security of modern communication systems. In order to tackle the problem, this paper introduces an Explainable AI-assisted Quantum-Safe Protocol Design framework for intelligent communications. In the proposed framework, post-quantum encryption algorithms are combined with the Explainable Artificial Intelligence (XAI) method to ensure both security and transparency. In particular, quantum-resistance measures, such as lattice-based cryptography, are utilized to prevent possible quantum attacks on data, whereas XAI tools constantly monitor network situations, security risks, and pr",
+      "content": "Explainable AI-Assisted Quantum-Safe Protocol Design for Intelligent Communication Systems Sam Abraham Parthasarathi Murugesan Ruby Dahiya Mohit Tiwari S. Madhurikkha K. Baskar The development of quantum computers brings serious obstacles to current encryption methods that may endanger the security of modern communication systems. In order to tackle the problem, this paper introduces an Explainable AI-assisted Quantum-Safe Protocol Design framework for intelligent communications. In the proposed framework, post-quantum encryption algorithms are combined with the Explainable Artificial Intelligence (XAI) method to ensure both security and transparency. In particular, quantum-resistance measures, such as lattice-based cryptography, are utilized to prevent possible quantum attacks on data, whereas XAI tools constantly monitor network situations, security risks, and protocol performances to suggest proper configurations. In contrast to the opaque AI models in previous frameworks, the framework not only ensures security but also enhances decision-making process through explainable adaptation policies. Experiments show enhancements in terms of security resilience, communication efficiency, and decision transparency. Sam Abraham, Parthasarathi Murugesan, Ruby Dahiya, Mohit Tiwari, S. Madhurikkha, K. Baskar (2026). Explainable AI-Assisted Quantum-Safe Protocol Design for Intelligent Communication Systems. Advances in Computational Intelligence and Robotics. https://doi.org/10.4018/979-8-2600-5662-2.ch007 Advances in Computational Intelligence and Robotics IGI Global Scientific Publishing 10.4018/979-8-2600-5662-2.ch007 0 citations cited quantum-safe communication post-quantum cryptography explainable AI lattice-based cryptography quantum attacks intelligent communication systems network security monitoring protocol configuration security resilience transparency in decision-making Cryptography and Data Security Quantum Information and Cryptography Cybersecurity and Information Systems Artificial Intelligence Cyber Security ORCID Crossref OpenAlex",
+      "year": 2026,
+      "publicationType": "Book Chapter",
+      "researchAreas": [
+        "Artificial Intelligence",
+        "Cyber Security"
+      ],
+      "keywords": [
+        "quantum-safe communication",
+        "post-quantum cryptography",
+        "explainable AI",
+        "lattice-based cryptography",
+        "quantum attacks",
+        "intelligent communication systems",
+        "network security monitoring",
+        "protocol configuration",
+        "security resilience",
+        "transparency in decision-making",
+        "Cryptography and Data Security",
+        "Quantum Information and Cryptography",
+        "Cybersecurity and Information Systems"
+      ],
+      "url": "https://doi.org/10.4018/979-8-2600-5662-2.ch007",
+      "metadata": {
+        "doi": "10.4018/979-8-2600-5662-2.ch007",
+        "venue": "Advances in Computational Intelligence and Robotics",
+        "publisher": "IGI Global Scientific Publishing",
+        "citations": 0,
+        "openAccess": "unknown",
+        "authors": "Sam Abraham, Parthasarathi Murugesan, Ruby Dahiya, Mohit Tiwari, S. Madhurikkha, K. Baskar"
+      }
+    },
+    {
       "id": "publication:doi:10.21203/rs.3.rs-11739412/v1",
       "collections": [
         "Publications"
@@ -1282,6 +1406,37 @@
         "citations": 0,
         "openAccess": "open",
         "authors": "Mohit Tiwari, Riya Mehdiratta"
+      }
+    },
+    {
+      "id": "publication:doi:10.21203/rs.3.rs-11947069/v1",
+      "collections": [
+        "Publications"
+      ],
+      "title": "When Evidence Sufficiency Is Not Enough: A Negative-Result Study of Sufficiency-Guided Retrieval-Augmented Generation for Biomedical Question Answering",
+      "summary": "Abstract We report a negative-result analysis of ESR-RAG, a biomedical question-answering prototype that combines evidence-sufficiency checks with abstention. Evaluation comprises a 40-question PubMedQA pilot, an incomplete 60-question controlled experiment and development ablations using Qwen2.5-7B-Instruct. On answerable pilot questions, ESR-RAG answered 15/40 and was correct on 10/40, compared with 30/40 for conventional retrieval-augmented generation and 26/40 for a local sufficiency-only baseline. After excluding five invalid synthetic edits, ESR-RAG produced opposite-label answers on 10/35 misleading-context cases and abstained on 22/35; conventional retrieval-augmented generation prod",
+      "content": "When Evidence Sufficiency Is Not Enough: A Negative-Result Study of Sufficiency-Guided Retrieval-Augmented Generation for Biomedical Question Answering Bhawna Mittal Moksha Arora Prof. Mohit Tiwari Abstract We report a negative-result analysis of ESR-RAG, a biomedical question-answering prototype that combines evidence-sufficiency checks with abstention. Evaluation comprises a 40-question PubMedQA pilot, an incomplete 60-question controlled experiment and development ablations using Qwen2.5-7B-Instruct. On answerable pilot questions, ESR-RAG answered 15/40 and was correct on 10/40, compared with 30/40 for conventional retrieval-augmented generation and 26/40 for a local sufficiency-only baseline. After excluding five invalid synthetic edits, ESR-RAG produced opposite-label answers on 10/35 misleading-context cases and abstained on 22/35; conventional retrieval-augmented generation produced opposite-label answers on 26/35. Among ESR-RAG’s thirteen answered cases, ten took the opposite label. The controlled experiment completed only 61/240 ESR-RAG instances. Its filtered misleading-context subset contains thirteen completed cases: three opposite-label answers and nine abstentions. The controlled set contains all forty pilot source questions and is not an independent replication. No saved ESR-RAG execution disclosed a conflict. Controlled review/audit files match the hash prefixes recorded in the reproduction report; the pilot review was reconstructed from recorded labels and reproduces the historical metric file byte-for-byte. Model-assisted validation, overlapping samples, incomplete execution and uncalibrated thresholds limit interpretation. The results document one controller’s over-abstention and do not establish improved discrimination or a general failure of evidence-sufficiency methods. Bhawna Mittal, Moksha Arora, Prof. Mohit Tiwari (2026). When Evidence Sufficiency Is Not Enough: A Negative-Result Study of Sufficiency-Guided Retrieval-Augmented Generation for Biomedical Question Answering. Research Square. https://doi.org/10.21203/rs.3.rs-11947069/v1 Research Square Springer Science and Business Media LLC 10.21203/rs.3.rs-11947069/v1 0 citations cited sufficiency of evidence retrieval-augmented generation biomedical question answering PubMedQA Qwen2.5-7B-Instruct Topic Modeling Information Retrieval and Search Behavior Biomedical Text Mining and Ontol",
+      "year": 2026,
+      "publicationType": "Preprint",
+      "researchAreas": [],
+      "keywords": [
+        "sufficiency of evidence",
+        "retrieval-augmented generation",
+        "biomedical question answering",
+        "PubMedQA",
+        "Qwen2.5-7B-Instruct",
+        "Topic Modeling",
+        "Information Retrieval and Search Behavior",
+        "Biomedical Text Mining and Ontologies"
+      ],
+      "url": "https://doi.org/10.21203/rs.3.rs-11947069/v1",
+      "metadata": {
+        "doi": "10.21203/rs.3.rs-11947069/v1",
+        "venue": "Research Square",
+        "publisher": "Springer Science and Business Media LLC",
+        "citations": 0,
+        "openAccess": "open",
+        "authors": "Bhawna Mittal, Moksha Arora, Prof. Mohit Tiwari"
       }
     },
     {
@@ -9976,161 +10131,6 @@
       }
     },
     {
-      "id": "publication:doi:10.1101/2023.08.30.23294367",
-      "collections": [
-        "Publications"
-      ],
-      "title": "Multi-omics investigation on the prognostic and predictive factors in metastatic breast cancer using data from Phase III ribociclib clinical trials: A statistical and machine learning analysis plan",
-      "summary": "A bstract In 2020, Novartis Pharmaceuticals Corporation and the U.S. Food and Drug Administration (FDA) started a 4-year scientific collaboration to find novel radiogenomics-based prognostic and predictive factors for HR+/HER2-metastatic breast cancer under a Research Collaboration Agreement. This manuscript aims to detail the guiding principles and methodology for this study. We include a discussion of internal and external clinical, genomics, imaging datasets, data processing workflows, and machine learning model development strategies. We also prospectively define our success criteria to ensure robust scientific outputs. Disclosure This publication reflects the views of the authors and sh",
-      "content": "Multi-omics investigation on the prognostic and predictive factors in metastatic breast cancer using data from Phase III ribociclib clinical trials: A statistical and machine learning analysis plan Thibaud Coroller Berkman Sahiner Anup Amatya Alexej Gossmann Konstantinos Karagiannis Ravi K. Samala Luis Santana-Quintero Nadia Solovieff Craig Wang Laleh Amiri-Kordestani Qian Cao Kenny H. Cha Rosane Charlab Orbach Frank H. Cross Tingting Hu Ruihao Huang Jeffrey Kraft Peter Krusche Yutong Li Zheng Li Ilya Mazo Conor Moloney Rahul Paul Jason Plawinski Susan Schnakenberg Paolo Serra Sean Smith Chi Song Fei Su Sajanth Subramaniam Mohit Tiwari Colin Vechery Xin Xiong Juan Pablo Zarate Jonathan Ziegler Hao Zhu Arunava Chakravartty Qi Liu David Ohlssen Nicholas Petrick Julie A. Schneider Mark Walderhaug Emmanuel Zuber A bstract In 2020, Novartis Pharmaceuticals Corporation and the U.S. Food and Drug Administration (FDA) started a 4-year scientific collaboration to find novel radiogenomics-based prognostic and predictive factors for HR+/HER2-metastatic breast cancer under a Research Collaboration Agreement. This manuscript aims to detail the guiding principles and methodology for this study. We include a discussion of internal and external clinical, genomics, imaging datasets, data processing workflows, and machine learning model development strategies. We also prospectively define our success criteria to ensure robust scientific outputs. Disclosure This publication reflects the views of the authors and should not be construed to represent FDA’s views or policies. Thibaud Coroller, Berkman Sahiner, Anup Amatya, Alexej Gossmann, Konstantinos Karagiannis, Ravi K. Samala, Luis Santana-Quintero, Nadia Solovieff, Craig Wang, Laleh Amiri-Kordestani, Qian Cao, Kenny H. Cha, Rosane Charlab Orbach, Frank H. Cross, Tingting Hu, Ruihao Huang, Jeffrey Kraft, Peter Krusche, Yutong Li, Zheng Li, Ilya Mazo, Conor Moloney, Rahul Paul, Jason Plawinski, Susan Schnakenberg, Paolo Serra, Sean Smith, Chi Song, Fei Su, Sajanth Subramaniam, Mohit Tiwari, Colin Vechery, Xin Xiong, Juan Pablo Zarate, Jonathan Ziegler, Hao Zhu, Arunava Chakravartty, Qi Liu, David Ohlssen, Nicholas Petrick, Julie A. Schneider, Mark Walderhaug, Emmanuel Zuber (2023). Multi-omics investigation on the prognostic and predictive factors in metastatic breast cancer using data from Phase III ribociclib clinical trials:",
-      "year": 2023,
-      "publicationType": "Preprint",
-      "researchAreas": [
-        "Artificial Intelligence",
-        "Machine Learning"
-      ],
-      "keywords": [
-        "Radiogenomics",
-        "Workflow",
-        "Food and drug administration",
-        "Medicine",
-        "Clinical trial",
-        "Medical physics",
-        "Breast cancer",
-        "Metastatic breast cancer",
-        "Artificial intelligence",
-        "Oncology",
-        "Cancer",
-        "Machine learning",
-        "Computer science",
-        "Internal medicine",
-        "Radiology",
-        "Radiomics",
-        "Database",
-        "Pharmacology",
-        "Advanced Breast Cancer Therapies",
-        "Radiomics and Machine Learning in Medical Imaging"
-      ],
-      "url": "https://doi.org/10.1101/2023.08.30.23294367",
-      "metadata": {
-        "doi": "10.1101/2023.08.30.23294367",
-        "venue": "medRxiv",
-        "publisher": "openRxiv",
-        "citations": 2,
-        "openAccess": "open",
-        "authors": "Thibaud Coroller, Berkman Sahiner, Anup Amatya, Alexej Gossmann, Konstantinos Karagiannis, Ravi K. Samala, Luis Santana-Quintero, Nadia Solovieff, Craig Wang, Laleh Amiri-Kordestani, Qian Cao, Kenny H. Cha, Rosane Charlab Orbach, Frank H. Cross, Tingting Hu, Ruihao Huang, Jeffrey Kraft, Peter Krusche, Yutong Li, Zheng Li, Ilya Mazo, Conor Moloney, Rahul Paul, Jason Plawinski, Susan Schnakenberg, Paolo Serra, Sean Smith, Chi Song, Fei Su, Sajanth Subramaniam, Mohit Tiwari, Colin Vechery, Xin Xiong, Juan Pablo Zarate, Jonathan Ziegler, Hao Zhu, Arunava Chakravartty, Qi Liu, David Ohlssen, Nicholas Petrick, Julie A. Schneider, Mark Walderhaug, Emmanuel Zuber"
-      }
-    },
-    {
-      "id": "publication:doi:10.1145/3647444.3647859",
-      "collections": [
-        "Publications"
-      ],
-      "title": "Multilevel Cloud resource Scheduling approach based on imagebased signature system",
-      "summary": "Abstract: Cloud computing is arising with developing fame in work process booking, particularly for logical work process. During resource allotment, the cloud computing climate might experience impressive issues as far as execution time and execution cost, which might prompt disturbances in assistance quality given to clients. Text Passwords are at this point a completely used affirmation part, but graphical passwords and biometrics are also used. Nevertheless, to make any system astoundingly secure we really want to improve comfort as well as security. Cloud resource scheduling is a critical aspect of cloud computing that involves efficiently allocating and managing cloud resources to meet ",
-      "content": "Multilevel Cloud resource Scheduling approach based on imagebased signature system Koushik Chakraborty Sweety Singhal Nancy Arya Mohit Tiwari Aasiya Khatoon Ashish Tiwari Abstract: Cloud computing is arising with developing fame in work process booking, particularly for logical work process. During resource allotment, the cloud computing climate might experience impressive issues as far as execution time and execution cost, which might prompt disturbances in assistance quality given to clients. Text Passwords are at this point a completely used affirmation part, but graphical passwords and biometrics are also used. Nevertheless, to make any system astoundingly secure we really want to improve comfort as well as security. Cloud resource scheduling is a critical aspect of cloud computing that involves efficiently allocating and managing cloud resources to meet the demands of applications and services. Various scheduling approaches aim to optimize resource utilization, minimize costs, and improve overall system performance. Automatically scaling resources up or down based on workload demand. Improves cost-efficiency by dynamically adjusting resources to match varying workloads, ensuring optimal performance during peak times and cost savings during low demand. Our proposed FSOS (Fastest scheduling Optimized system) algorithm is most probably used for the framework so that the performance may increase. It uses components of both Graphical and Text Password plans. In this proposed FSOS (Fastest scheduling Optimized system) mannequin we have in contrast with the most famous algorithms like multi-objective scheduling (MOS), fee conscious scheduling (SCAS) are the various scheduling algorithms to make cloud services secure and highly available to the end users. In this exploration, we endeavor to show the most well-known three static errand booking calculations execution of various algorithm system. All the algorithms are calculating the total execution cost and timing of different algorithms. Koushik Chakraborty, Sweety Singhal, Nancy Arya, Mohit Tiwari, Aasiya Khatoon, Ashish Tiwari (2023). Multilevel Cloud resource Scheduling approach based on imagebased signature system. Proceedings of the 5th International Conference on Information Management & Machine Intelligence. https://doi.org/10.1145/3647444.3647859 Proceedings of the 5th International Conference on Inform",
-      "year": 2023,
-      "publicationType": "Conference Paper",
-      "researchAreas": [
-        "Cyber Security",
-        "Blockchain",
-        "Cloud Computing"
-      ],
-      "keywords": [
-        "Computer science",
-        "Cloud computing",
-        "Distributed computing",
-        "Scheduling (production processes)",
-        "Operating system",
-        "Engineering",
-        "Cloud Computing and Resource Management",
-        "Blockchain Technology Applications and Security",
-        "Caching and Content Delivery"
-      ],
-      "url": "https://doi.org/10.1145/3647444.3647859",
-      "metadata": {
-        "doi": "10.1145/3647444.3647859",
-        "venue": "Proceedings of the 5th International Conference on Information Management & Machine Intelligence",
-        "publisher": "ACM",
-        "citations": 2,
-        "openAccess": "unknown",
-        "authors": "Koushik Chakraborty, Sweety Singhal, Nancy Arya, Mohit Tiwari, Aasiya Khatoon, Ashish Tiwari"
-      }
-    },
-    {
-      "id": "publication:doi:10.1109/icses60034.2023.10465436",
-      "collections": [
-        "Publications"
-      ],
-      "title": "Optimistic Boosting Internet Connection Throughput by Incorporating Blockchain Filters into Network Infrastructure",
-      "summary": "This study examines how blockchain filters might modify network architecture to boost internet speed. This novel strategy may address the growing need for faster, more reliable internet connections in a future where digital connectedness is crucial. Our work develops a blockchain-based filtering mechanism, evaluates performance, and uses mathematical modelling, simulations, and statistical analysis. Blockchain filters reduce latency, increase throughput, and reduce packet loss. It has major ramifications for network providers and customers. Network providers can improve resource allocation, customer happiness, and income streams, while customers may enjoy quicker connections, lower latency, ",
-      "content": "Optimistic Boosting Internet Connection Throughput by Incorporating Blockchain Filters into Network Infrastructure C Ambika Bhuvaneswari Neha Garg B. R. Supreeth Pramod Kumar Patjoshi C. UshaPriya Mohit Tiwari This study examines how blockchain filters might modify network architecture to boost internet speed. This novel strategy may address the growing need for faster, more reliable internet connections in a future where digital connectedness is crucial. Our work develops a blockchain-based filtering mechanism, evaluates performance, and uses mathematical modelling, simulations, and statistical analysis. Blockchain filters reduce latency, increase throughput, and reduce packet loss. It has major ramifications for network providers and customers. Network providers can improve resource allocation, customer happiness, and income streams, while customers may enjoy quicker connections, lower latency, and better security online. The report also suggests scalability, security, and real-world deployment to maximize this disruptive technology. This discovery enables a brighter, more efficient future for global internet access as the digital world evolves. C Ambika Bhuvaneswari, Neha Garg, B. R. Supreeth, Pramod Kumar Patjoshi, C. UshaPriya, Mohit Tiwari (2023). Optimistic Boosting Internet Connection Throughput by Incorporating Blockchain Filters into Network Infrastructure. 2023 International Conference on Innovative Computing, Intelligent Communication and Smart Electrical Systems (ICSES). https://doi.org/10.1109/icses60034.2023.10465436 2023 International Conference on Innovative Computing, Intelligent Communication and Smart Electrical Systems (ICSES) IEEE 10.1109/icses60034.2023.10465436 5 citations cited Boosting (machine learning) Computer science Computer network Throughput Blockchain The Internet Internet of Things Internet access Computer security Telecommunications Wireless World Wide Web Artificial intelligence Brain Tumor Detection and Classification IoT and Edge/Fog Computing Advanced Data and IoT Technologies Artificial Intelligence Cyber Security Blockchain Machine Learning Cloud Computing Internet of Things ORCID Crossref OpenAlex",
-      "year": 2023,
-      "publicationType": "Conference Paper",
-      "researchAreas": [
-        "Artificial Intelligence",
-        "Cyber Security",
-        "Blockchain",
-        "Machine Learning",
-        "Cloud Computing",
-        "Internet of Things"
-      ],
-      "keywords": [
-        "Boosting (machine learning)",
-        "Computer science",
-        "Computer network",
-        "Throughput",
-        "Blockchain",
-        "The Internet",
-        "Internet of Things",
-        "Internet access",
-        "Computer security",
-        "Telecommunications",
-        "Wireless",
-        "World Wide Web",
-        "Artificial intelligence",
-        "Brain Tumor Detection and Classification",
-        "IoT and Edge/Fog Computing",
-        "Advanced Data and IoT Technologies"
-      ],
-      "url": "https://doi.org/10.1109/icses60034.2023.10465436",
-      "metadata": {
-        "doi": "10.1109/icses60034.2023.10465436",
-        "venue": "2023 International Conference on Innovative Computing, Intelligent Communication and Smart Electrical Systems (ICSES)",
-        "publisher": "IEEE",
-        "citations": 5,
-        "openAccess": "unknown",
-        "authors": "C Ambika Bhuvaneswari, Neha Garg, B. R. Supreeth, Pramod Kumar Patjoshi, C. UshaPriya, Mohit Tiwari"
-      }
-    },
-    {
-      "id": "publication:doi:10.13140/rg.2.2.12185.19045",
-      "collections": [
-        "Publications"
-      ],
-      "title": "participated in the One Week International Online Faculty Development Programme (FDP) on “Multidisciplinary Approach in Research Methodology”from 11-09-2023 to 17-09-2023 Organised by Departments of Biotechnology, History, Physics,Electronics & Chemistry of Sri Y.N.College (A), Narsapur, W.G.Dt.,Andhra Pradesh, India.",
-      "summary": "Mohit Tiwari (2023). participated in the One Week International Online Faculty Development Programme (FDP) on “Multidisciplinary Approach in Research Methodology”from 11-09-2023 to 17-09-2023 Organised by Departments of Biotechnology, History, Physics,Electronics & Chemistry of Sri Y.N.College (A), Narsapur, W.G.Dt.,Andhra Pradesh, India.. https://doi.org/10.13140/rg.2.2.12185.19045",
-      "content": "participated in the One Week International Online Faculty Development Programme (FDP) on “Multidisciplinary Approach in Research Methodology”from 11-09-2023 to 17-09-2023 Organised by Departments of Biotechnology, History, Physics,Electronics & Chemistry of Sri Y.N.College (A), Narsapur, W.G.Dt.,Andhra Pradesh, India. Mohit Tiwari Mohit Tiwari (2023). participated in the One Week International Online Faculty Development Programme (FDP) on “Multidisciplinary Approach in Research Methodology”from 11-09-2023 to 17-09-2023 Organised by Departments of Biotechnology, History, Physics,Electronics & Chemistry of Sri Y.N.College (A), Narsapur, W.G.Dt.,Andhra Pradesh, India.. https://doi.org/10.13140/rg.2.2.12185.19045 10.13140/rg.2.2.12185.19045 0 citations cited Faculty development Higher education Qualitative research Professional development ORCID OpenAlex",
-      "year": 2023,
-      "publicationType": "Other",
-      "researchAreas": [],
-      "keywords": [
-        "Faculty development",
-        "Higher education",
-        "Qualitative research",
-        "Professional development"
-      ],
-      "url": "https://doi.org/10.13140/rg.2.2.12185.19045",
-      "metadata": {
-        "doi": "10.13140/rg.2.2.12185.19045",
-        "venue": null,
-        "publisher": null,
-        "citations": 0,
-        "openAccess": "open",
-        "authors": "Mohit Tiwari"
-      }
-    },
-    {
       "id": "repository:1472100008",
       "collections": [
         "Projects",
@@ -11586,8 +11586,8 @@
         "Metrics"
       ],
       "title": "Publications",
-      "summary": "Publications: 613. Source: ORCID.",
-      "content": "publications Publications 613 ORCID ",
+      "summary": "Publications: 617. Source: ORCID.",
+      "content": "publications Publications 617 ORCID ",
       "year": null,
       "publicationType": null,
       "researchAreas": [],
@@ -11598,7 +11598,7 @@
       ],
       "url": null,
       "metadata": {
-        "value": 613,
+        "value": 617,
         "source": "ORCID",
         "status": "verified"
       }

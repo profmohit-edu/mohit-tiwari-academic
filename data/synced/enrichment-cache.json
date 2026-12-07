@@ -19511,5 +19511,433 @@
       "publisherUrl": "https://doi.org/10.1007/s44564-026-00050-x"
     },
     "enrichedAt": "2026-11-30T13:30:13.211Z"
+  },
+  "10.4018/979-8-2600-0191-2.ch009": {
+    "crossref": {
+      "title": "A Lattice-Based Post-Quantum Authentication Framework Using CRYSTALS-Kyber for Secure Communications and Digital Trust",
+      "authors": [
+        "Roshan Chitranshi",
+        "Stefina Macwan",
+        "Raynukaazhakarsamy",
+        "T. Santhymol",
+        "Mohit Tiwari",
+        "N. V. Keerthana",
+        "T. Nithya"
+      ],
+      "authorIdentifiers": [
+        {
+          "name": "Roshan Chitranshi",
+          "orcid": "0009-0000-4497-7540"
+        },
+        {
+          "name": "Stefina Macwan",
+          "orcid": "0009-0002-6706-0844"
+        },
+        {
+          "name": "Raynukaazhakarsamy",
+          "orcid": "0009-0001-4237-7768"
+        },
+        {
+          "name": "T. Santhymol",
+          "orcid": "0009-0004-4873-1045"
+        },
+        {
+          "name": "Mohit Tiwari",
+          "orcid": "0000-0003-1836-3451"
+        },
+        {
+          "name": "N. V. Keerthana",
+          "orcid": "0000-0001-8878-2083"
+        },
+        {
+          "name": "T. Nithya",
+          "orcid": "0000-0001-9738-9910"
+        }
+      ],
+      "venue": "Quantum Computing Innovations for Secure Communications and Digital Trust",
+      "publisher": "IGI Global Scientific Publishing",
+      "volume": null,
+      "issue": null,
+      "pages": "263-302",
+      "publicationDate": "2027-01-05",
+      "type": "Book Chapter",
+      "abstract": "The development of quantum computing presents a huge challenge to cryptography. A Post-Quantum Cryptographic Authentication Framework for Secure Communication is designed with the purpose of providing confidentiality, authenticity and integrity of data protection mechanisms against attacks both in classical and quantum computing scenarios. This framework incorporates the use of cryptographic methods based on lattices such as post-quantum digital signature schemes and post-quantum key encapsulation mechanisms to ensure the establishment of strong identity authentication and generation of secret keys. A multilayer structure is established to guarantee efficient authentication, encryption of information and management of secret keys while ensuring the flexibility of the system for the cloud, Internet of Things (IoT) and distributed networks. A framework that enables the hybrid implementation of cryptography is also considered with the aim of achieving compatibility between the new post-quantum system and current security infrastructure.",
+      "keywords": [],
+      "pdf": null,
+      "publisherUrl": "https://doi.org/10.4018/979-8-2600-0191-2.ch009"
+    },
+    "openAlex": {
+      "title": "A Lattice-Based Post-Quantum Authentication Framework Using CRYSTALS-Kyber for Secure Communications and Digital Trust",
+      "authors": [
+        "Roshan Chitranshi",
+        "Stefina Macwan",
+        "Raynukaazhakarsamy",
+        "T. Santhymol",
+        "Mohit Tiwari",
+        "N. V. Keerthana",
+        "T. Nithya"
+      ],
+      "authorIdentifiers": [
+        {
+          "name": "Roshan Chitranshi",
+          "orcid": "0009-0000-4497-7540"
+        },
+        {
+          "name": "Stefina Macwan",
+          "orcid": "0009-0002-6706-0844"
+        },
+        {
+          "name": "Raynukaazhakarsamy",
+          "orcid": "0009-0001-4237-7768"
+        },
+        {
+          "name": "T. Santhymol",
+          "orcid": "0009-0004-4873-1045"
+        },
+        {
+          "name": "Mohit Tiwari",
+          "orcid": "0000-0003-1836-3451"
+        },
+        {
+          "name": "N. V. Keerthana",
+          "orcid": "0000-0001-8878-2083"
+        },
+        {
+          "name": "T. Nithya",
+          "orcid": "0000-0001-9738-9910"
+        }
+      ],
+      "venue": "IGI Global eBooks",
+      "publisher": "IGI Global",
+      "publicationDate": "2026-12-03",
+      "abstract": "The development of quantum computing presents a huge challenge to cryptography. A Post-Quantum Cryptographic Authentication Framework for Secure Communication is designed with the purpose of providing confidentiality, authenticity and integrity of data protection mechanisms against attacks both in classical and quantum computing scenarios. This framework incorporates the use of cryptographic methods based on lattices such as post-quantum digital signature schemes and post-quantum key encapsulation mechanisms to ensure the establishment of strong identity authentication and generation of secret keys. A multilayer structure is established to guarantee efficient authentication, encryption of information and management of secret keys while ensuring the flexibility of the system for the cloud, Internet of Things (IoT) and distributed networks. A framework that enables the hybrid implementation of cryptography is also considered with the aim of achieving compatibility between the new post-quantum system and current security infrastructure.",
+      "keywords": [
+        "post-quantum cryptography",
+        "lattice-based cryptography",
+        "CRYSTALS-Kyber",
+        "digital signatures",
+        "key encapsulation mechanism",
+        "authentication",
+        "secure communication",
+        "hybrid encryption",
+        "Internet of Things security",
+        "cloud security",
+        "distributed networks",
+        "key management",
+        "quantum computing threats",
+        "Cryptography and Data Security",
+        "Quantum Information and Cryptography",
+        "Advanced Authentication Protocols Security"
+      ],
+      "citationCount": 0,
+      "isOpenAccess": false,
+      "openAccessUrl": null,
+      "pdf": null,
+      "publisherUrl": "https://doi.org/10.4018/979-8-2600-0191-2.ch009"
+    },
+    "enrichedAt": "2026-12-07T13:14:04.345Z"
+  },
+  "10.4018/979-8-2600-5662-2.ch007": {
+    "crossref": {
+      "title": "Explainable AI-Assisted Quantum-Safe Protocol Design for Intelligent Communication Systems",
+      "authors": [
+        "Sam Abraham",
+        "Parthasarathi Murugesan",
+        "Ruby Dahiya",
+        "Mohit Tiwari",
+        "S. Madhurikkha",
+        "K. Baskar"
+      ],
+      "authorIdentifiers": [
+        {
+          "name": "Sam Abraham",
+          "orcid": null
+        },
+        {
+          "name": "Parthasarathi Murugesan",
+          "orcid": "0009-0007-5219-7940"
+        },
+        {
+          "name": "Ruby Dahiya",
+          "orcid": null
+        },
+        {
+          "name": "Mohit Tiwari",
+          "orcid": "0000-0003-1836-3451"
+        },
+        {
+          "name": "S. Madhurikkha",
+          "orcid": "0000-0002-4188-5330"
+        },
+        {
+          "name": "K. Baskar",
+          "orcid": "0009-0009-8098-9536"
+        }
+      ],
+      "venue": "Advances in Computational Intelligence and Robotics",
+      "publisher": "IGI Global Scientific Publishing",
+      "volume": null,
+      "issue": null,
+      "pages": "195-228",
+      "publicationDate": "2026-12-18",
+      "type": "Book Chapter",
+      "abstract": "The development of quantum computers brings serious obstacles to current encryption methods that may endanger the security of modern communication systems. In order to tackle the problem, this paper introduces an Explainable AI-assisted Quantum-Safe Protocol Design framework for intelligent communications. In the proposed framework, post-quantum encryption algorithms are combined with the Explainable Artificial Intelligence (XAI) method to ensure both security and transparency. In particular, quantum-resistance measures, such as lattice-based cryptography, are utilized to prevent possible quantum attacks on data, whereas XAI tools constantly monitor network situations, security risks, and protocol performances to suggest proper configurations. In contrast to the opaque AI models in previous frameworks, the framework not only ensures security but also enhances decision-making process through explainable adaptation policies. Experiments show enhancements in terms of security resilience, communication efficiency, and decision transparency.",
+      "keywords": [],
+      "pdf": null,
+      "publisherUrl": "https://doi.org/10.4018/979-8-2600-5662-2.ch007"
+    },
+    "openAlex": {
+      "title": "Explainable AI-Assisted Quantum-Safe Protocol Design for Intelligent Communication Systems",
+      "authors": [
+        "Sam Abraham",
+        "Parthasarathi Murugesan",
+        "Ruby Dahiya",
+        "Mohit Tiwari",
+        "S. Madhurikkha",
+        "K. Baskar"
+      ],
+      "authorIdentifiers": [
+        {
+          "name": "Sam Abraham",
+          "orcid": null
+        },
+        {
+          "name": "Parthasarathi Murugesan",
+          "orcid": "0009-0007-5219-7940"
+        },
+        {
+          "name": "Ruby Dahiya",
+          "orcid": "0000-0001-9492-2054"
+        },
+        {
+          "name": "Mohit Tiwari",
+          "orcid": "0000-0003-1836-3451"
+        },
+        {
+          "name": "S. Madhurikkha",
+          "orcid": "0000-0002-4188-5330"
+        },
+        {
+          "name": "K. Baskar",
+          "orcid": "0009-0009-8098-9536"
+        }
+      ],
+      "venue": "Advances in computational intelligence and robotics book series",
+      "publisher": "IGI Global",
+      "publicationDate": "2026-12-04",
+      "abstract": "The development of quantum computers brings serious obstacles to current encryption methods that may endanger the security of modern communication systems. In order to tackle the problem, this paper introduces an Explainable AI-assisted Quantum-Safe Protocol Design framework for intelligent communications. In the proposed framework, post-quantum encryption algorithms are combined with the Explainable Artificial Intelligence (XAI) method to ensure both security and transparency. In particular, quantum-resistance measures, such as lattice-based cryptography, are utilized to prevent possible quantum attacks on data, whereas XAI tools constantly monitor network situations, security risks, and protocol performances to suggest proper configurations. In contrast to the opaque AI models in previous frameworks, the framework not only ensures security but also enhances decision-making process through explainable adaptation policies. Experiments show enhancements in terms of security resilience, communication efficiency, and decision transparency.",
+      "keywords": [
+        "quantum-safe communication",
+        "post-quantum cryptography",
+        "explainable AI",
+        "lattice-based cryptography",
+        "quantum attacks",
+        "intelligent communication systems",
+        "network security monitoring",
+        "protocol configuration",
+        "security resilience",
+        "transparency in decision-making",
+        "Cryptography and Data Security",
+        "Quantum Information and Cryptography",
+        "Cybersecurity and Information Systems"
+      ],
+      "citationCount": 0,
+      "isOpenAccess": false,
+      "openAccessUrl": null,
+      "pdf": null,
+      "publisherUrl": "https://doi.org/10.4018/979-8-2600-5662-2.ch007"
+    },
+    "enrichedAt": "2026-12-07T13:14:04.376Z"
+  },
+  "10.4018/979-8-2600-0191-2.ch013": {
+    "crossref": {
+      "title": "A McEliece–Rainbow Quantum-Resistant Blockchain System for Data Protection and Digital Trust",
+      "authors": [
+        "I. Nandhini",
+        "P. Sathyabama",
+        "Parthasarathi Murugesan",
+        "Mohit Tiwari",
+        "Vasantha Rudramalla",
+        "S. Sangeetha"
+      ],
+      "authorIdentifiers": [
+        {
+          "name": "I. Nandhini",
+          "orcid": "0009-0003-9296-8675"
+        },
+        {
+          "name": "P. Sathyabama",
+          "orcid": "0009-0001-9331-9218"
+        },
+        {
+          "name": "Parthasarathi Murugesan",
+          "orcid": "0009-0007-5219-7940"
+        },
+        {
+          "name": "Mohit Tiwari",
+          "orcid": "0000-0003-1836-3451"
+        },
+        {
+          "name": "Vasantha Rudramalla",
+          "orcid": "0009-0009-0528-0594"
+        },
+        {
+          "name": "S. Sangeetha",
+          "orcid": "0000-0003-4661-6284"
+        }
+      ],
+      "venue": "Quantum Computing Innovations for Secure Communications and Digital Trust",
+      "publisher": "IGI Global Scientific Publishing",
+      "volume": null,
+      "issue": null,
+      "pages": "395-434",
+      "publicationDate": "2027-01-05",
+      "type": "Book Chapter",
+      "abstract": "In this chapter, we propose the MR-QBDS (McElieceRainbow Quantum Blockchain Distributed System), which integrates both code-based and multivariate cryptographic algorithms to enable safe and efficient decentralized computations using quantum computers. It leverages the McEliece algorithm for the safe key exchange and encryption process while using the Rainbow protocol for user authentication in an efficient manner and with quantum resistance. The MR-QBDS system is based on a hybrid consensus algorithm by using both PBFT (Practical Byzantine Fault Tolerance) and PoS (Proof-of-Stake) methods for handling any threats from the hostile nodes as well as issues within the network. Moreover, a system based on artificial intelligence will be implemented for detecting any anomalies. According to the performance criteria, including transaction throughput, delay time, cryptography overheads, and quantum security degree, the suggested framework shows a promising balance between security and performance.",
+      "keywords": [],
+      "pdf": null,
+      "publisherUrl": "https://doi.org/10.4018/979-8-2600-0191-2.ch013"
+    },
+    "openAlex": {
+      "title": "A McEliece–Rainbow Quantum-Resistant Blockchain System for Data Protection and Digital Trust",
+      "authors": [
+        "I. Nandhini",
+        "P. Sathyabama",
+        "Parthasarathi Murugesan",
+        "Mohit Tiwari",
+        "Vasantha Rudramalla",
+        "S. Sangeetha"
+      ],
+      "authorIdentifiers": [
+        {
+          "name": "I. Nandhini",
+          "orcid": "0009-0003-9296-8675"
+        },
+        {
+          "name": "P. Sathyabama",
+          "orcid": "0009-0001-9331-9218"
+        },
+        {
+          "name": "Parthasarathi Murugesan",
+          "orcid": "0009-0007-5219-7940"
+        },
+        {
+          "name": "Mohit Tiwari",
+          "orcid": "0000-0003-1836-3451"
+        },
+        {
+          "name": "Vasantha Rudramalla",
+          "orcid": "0009-0009-0528-0594"
+        },
+        {
+          "name": "S. Sangeetha",
+          "orcid": "0000-0003-4661-6284"
+        }
+      ],
+      "venue": "IGI Global eBooks",
+      "publisher": "IGI Global",
+      "publicationDate": "2026-12-03",
+      "abstract": "In this chapter, we propose the MR-QBDS (McElieceRainbow Quantum Blockchain Distributed System), which integrates both code-based and multivariate cryptographic algorithms to enable safe and efficient decentralized computations using quantum computers. It leverages the McEliece algorithm for the safe key exchange and encryption process while using the Rainbow protocol for user authentication in an efficient manner and with quantum resistance. The MR-QBDS system is based on a hybrid consensus algorithm by using both PBFT (Practical Byzantine Fault Tolerance) and PoS (Proof-of-Stake) methods for handling any threats from the hostile nodes as well as issues within the network. Moreover, a system based on artificial intelligence will be implemented for detecting any anomalies. According to the performance criteria, including transaction throughput, delay time, cryptography overheads, and quantum security degree, the suggested framework shows a promising balance between security and performance.",
+      "keywords": [
+        "quantum-resistant blockchain",
+        "McEliece cryptosystem",
+        "multivariate public-key cryptography",
+        "code-based cryptography",
+        "hybrid consensus",
+        "PBFT",
+        "proof-of-stake",
+        "key exchange",
+        "user authentication",
+        "anomaly detection",
+        "artificial intelligence",
+        "transaction throughput",
+        "Blockchain Technology Applications and Security",
+        "Cryptography and Data Security",
+        "Blockchain Technology in Education and Learning"
+      ],
+      "citationCount": 0,
+      "isOpenAccess": false,
+      "openAccessUrl": null,
+      "pdf": null,
+      "publisherUrl": "https://doi.org/10.4018/979-8-2600-0191-2.ch013"
+    },
+    "enrichedAt": "2026-12-07T13:14:04.383Z"
+  },
+  "10.21203/rs.3.rs-11947069/v1": {
+    "crossref": {
+      "title": "When Evidence Sufficiency Is Not Enough: A Negative-Result Study of Sufficiency-Guided Retrieval-Augmented Generation for Biomedical Question Answering",
+      "authors": [
+        "Bhawna Mittal",
+        "Moksha Arora",
+        "Prof. Mohit Tiwari"
+      ],
+      "authorIdentifiers": [
+        {
+          "name": "Bhawna Mittal",
+          "orcid": "0009-0004-7962-4648"
+        },
+        {
+          "name": "Moksha Arora",
+          "orcid": "0009-0001-0016-6057"
+        },
+        {
+          "name": "Prof. Mohit Tiwari",
+          "orcid": "0000-0003-1836-3451"
+        }
+      ],
+      "venue": null,
+      "publisher": "Springer Science and Business Media LLC",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "publicationDate": "2026-12-04",
+      "type": "Preprint",
+      "abstract": "Abstract We report a negative-result analysis of ESR-RAG, a biomedical question-answering prototype that combines evidence-sufficiency checks with abstention. Evaluation comprises a 40-question PubMedQA pilot, an incomplete 60-question controlled experiment and development ablations using Qwen2.5-7B-Instruct. On answerable pilot questions, ESR-RAG answered 15/40 and was correct on 10/40, compared with 30/40 for conventional retrieval-augmented generation and 26/40 for a local sufficiency-only baseline. After excluding five invalid synthetic edits, ESR-RAG produced opposite-label answers on 10/35 misleading-context cases and abstained on 22/35; conventional retrieval-augmented generation produced opposite-label answers on 26/35. Among ESR-RAG’s thirteen answered cases, ten took the opposite label. The controlled experiment completed only 61/240 ESR-RAG instances. Its filtered misleading-context subset contains thirteen completed cases: three opposite-label answers and nine abstentions. The controlled set contains all forty pilot source questions and is not an independent replication. No saved ESR-RAG execution disclosed a conflict. Controlled review/audit files match the hash prefixes recorded in the reproduction report; the pilot review was reconstructed from recorded labels and reproduces the historical metric file byte-for-byte. Model-assisted validation, overlapping samples, incomplete execution and uncalibrated thresholds limit interpretation. The results document one controller’s over-abstention and do not establish improved discrimination or a general failure of evidence-sufficiency methods.",
+      "keywords": [],
+      "pdf": null,
+      "publisherUrl": "https://doi.org/10.21203/rs.3.rs-11947069/v1"
+    },
+    "openAlex": {
+      "title": "When Evidence Sufficiency Is Not Enough: A Negative-Result Study of Sufficiency-Guided Retrieval-Augmented Generation for Biomedical Question Answering",
+      "authors": [
+        "Bhawna Mittal",
+        "Moksha Arora",
+        "Mohit Tiwari"
+      ],
+      "authorIdentifiers": [
+        {
+          "name": "Bhawna Mittal",
+          "orcid": "0009-0004-7962-4648"
+        },
+        {
+          "name": "Moksha Arora",
+          "orcid": "0009-0001-0016-6057"
+        },
+        {
+          "name": "Mohit Tiwari",
+          "orcid": "0000-0003-1836-3451"
+        }
+      ],
+      "venue": "Research Square",
+      "publisher": null,
+      "publicationDate": "2026-12-04",
+      "abstract": "We report a negative-result analysis of ESR-RAG, a biomedical question-answering prototype that combines evidence-sufficiency checks with abstention. Evaluation comprises a 40-question PubMedQA pilot, an incomplete 60-question controlled experiment and development ablations using Qwen2.5-7B-Instruct. On answerable pilot questions, ESR-RAG answered 15/40 and was correct on 10/40, compared with 30/40 for conventional retrieval-augmented generation and 26/40 for a local sufficiency-only baseline. After excluding five invalid synthetic edits, ESR-RAG produced opposite-label answers on 10/35 misleading-context cases and abstained on 22/35; conventional retrieval-augmented generation produced opposite-label answers on 26/35. Among ESR-RAG’s thirteen answered cases, ten took the opposite label. The controlled experiment completed only 61/240 ESR-RAG instances. Its filtered misleading-context subset contains thirteen completed cases: three opposite-label answers and nine abstentions. The controlled set contains all forty pilot source questions and is not an independent replication. No saved ESR-RAG execution disclosed a conflict. Controlled review/audit files match the hash prefixes recorded in the reproduction report; the pilot review was reconstructed from recorded labels and reproduces the historical metric file byte-for-byte. Model-assisted validation, overlapping samples, incomplete execution and uncalibrated thresholds limit interpretation. The results document one controller’s over-abstention and do not establish improved discrimination or a general failure of evidence-sufficiency methods.",
+      "keywords": [
+        "sufficiency of evidence",
+        "retrieval-augmented generation",
+        "biomedical question answering",
+        "PubMedQA",
+        "Qwen2.5-7B-Instruct",
+        "Topic Modeling",
+        "Information Retrieval and Search Behavior",
+        "Biomedical Text Mining and Ontologies"
+      ],
+      "citationCount": 0,
+      "isOpenAccess": true,
+      "openAccessUrl": "https://doi.org/10.21203/rs.3.rs-11947069/v1",
+      "pdf": "https://www.researchsquare.com/article/rs-11947069/v1.pdf",
+      "publisherUrl": "https://doi.org/10.21203/rs.3.rs-11947069/v1"
+    },
+    "enrichedAt": "2026-12-07T13:14:04.666Z"
   }
 }

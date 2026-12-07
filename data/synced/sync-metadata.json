@@ -1,11 +1,11 @@
 {
   "orcid": {
     "orcidId": "0000-0003-1836-3451",
-    "rawGroupCount": 1065,
-    "deduplicatedWorkCount": 688,
+    "rawGroupCount": 1069,
+    "deduplicatedWorkCount": 692,
     "sitePublicationCount": 300,
     "enrichedPublicationCount": 224,
-    "synchronizedAt": "2026-11-30T13:30:13.255Z"
+    "synchronizedAt": "2026-12-07T13:14:04.703Z"
   },
   "github": {
     "username": "profmohit-edu",
@@ -18,6 +18,6 @@
       "Research Software": 3,
       "Cyber Security": 1
     },
-    "synchronizedAt": "2026-11-30T13:30:22.082Z"
+    "synchronizedAt": "2026-12-07T13:14:11.836Z"
   }
 }

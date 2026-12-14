@@ -1,5 +1,30 @@
 [
   {
+    "id": 1488210082,
+    "name": "proofpath-relate",
+    "fullName": "profmohit-edu/proofpath-relate",
+    "description": "ProofPath: a local approval evidence demo using the embedded Relate graph database.",
+    "url": "https://github.com/profmohit-edu/proofpath-relate",
+    "homepage": null,
+    "topics": [
+      "relate",
+      "relate-neo4j-hackathon"
+    ],
+    "languages": {
+      "Python": 12868
+    },
+    "primaryLanguage": "Python",
+    "stars": 0,
+    "forks": 0,
+    "license": null,
+    "readmeSummary": "A signed approval is not proof of authority. ProofPath uses an embedded Relate graph to show who was authorized, where, and when.",
+    "category": "Utilities",
+    "archived": false,
+    "fork": false,
+    "createdAt": "2026-12-08T09:05:59Z",
+    "updatedAt": "2026-12-08T09:08:45Z"
+  },
+  {
     "id": 1472100008,
     "name": "mistrimitra",
     "fullName": "profmohit-edu/mistrimitra",

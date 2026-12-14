@@ -5,19 +5,19 @@
     "deduplicatedWorkCount": 692,
     "sitePublicationCount": 300,
     "enrichedPublicationCount": 224,
-    "synchronizedAt": "2026-12-07T13:14:04.703Z"
+    "synchronizedAt": "2026-12-14T19:02:44.146Z"
   },
   "github": {
     "username": "profmohit-edu",
-    "repositoryCount": 40,
+    "repositoryCount": 41,
     "categoryCounts": {
-      "Utilities": 19,
+      "Utilities": 20,
       "Research Platforms": 4,
       "AI": 8,
       "Teaching": 5,
       "Research Software": 3,
       "Cyber Security": 1
     },
-    "synchronizedAt": "2026-12-07T13:14:11.836Z"
+    "synchronizedAt": "2026-12-14T19:02:49.939Z"
   }
 }

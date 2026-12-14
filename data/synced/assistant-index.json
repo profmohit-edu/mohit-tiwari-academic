@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-07T13:14:11.851Z",
-  "documentCount": 362,
+  "generatedAt": "2026-12-14T19:02:49.962Z",
+  "documentCount": 363,
   "collectionCounts": {
     "Publications": 300,
-    "Projects": 41,
+    "Projects": 42,
     "Datasets": 1,
     "Software": 7,
-    "GitHub": 40,
+    "GitHub": 41,
     "Patents": 0,
     "Teaching": 15,
     "Metrics": 14
@@ -10131,6 +10131,34 @@
       }
     },
     {
+      "id": "repository:1488210082",
+      "collections": [
+        "Projects",
+        "GitHub"
+      ],
+      "title": "proofpath-relate",
+      "summary": "ProofPath: a local approval evidence demo using the embedded Relate graph database.",
+      "content": "proofpath-relate ProofPath: a local approval evidence demo using the embedded Relate graph database. A signed approval is not proof of authority. ProofPath uses an embedded Relate graph to show who was authorized, where, and when. relate relate-neo4j-hackathon Python Utilities",
+      "year": 2026,
+      "publicationType": null,
+      "researchAreas": [],
+      "keywords": [
+        "relate",
+        "relate-neo4j-hackathon",
+        "Python",
+        "Utilities"
+      ],
+      "url": "https://github.com/profmohit-edu/proofpath-relate",
+      "metadata": {
+        "category": "Utilities",
+        "language": "Python",
+        "stars": 0,
+        "forks": 0,
+        "license": null,
+        "updatedAt": "2026-12-08T09:08:45Z"
+      }
+    },
+    {
       "id": "repository:1472100008",
       "collections": [
         "Projects",
@@ -11747,8 +11775,8 @@
         "Metrics"
       ],
       "title": "Projects",
-      "summary": "Projects: 26. Source: GitHub.",
-      "content": "projects Projects 26 GitHub ",
+      "summary": "Projects: 27. Source: GitHub.",
+      "content": "projects Projects 27 GitHub ",
       "year": null,
       "publicationType": null,
       "researchAreas": [],
@@ -11759,7 +11787,7 @@
       ],
       "url": null,
       "metadata": {
-        "value": 26,
+        "value": 27,
         "source": "GitHub",
         "status": "verified"
       }
